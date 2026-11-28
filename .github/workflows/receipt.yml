@@ -17,7 +17,7 @@ jobs:
   reprint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # Standard library only, so the runner's own python3 is enough (no setup-python version drift).
       - run: python3 -m unittest discover -s tests
       - run: python3 scripts/receipt.py

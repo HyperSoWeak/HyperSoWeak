@@ -141,7 +141,7 @@ assets/*.svg            outputs: receipt-{activity,skills}-{light,dark}.svg, bad
 ## GitHub Action
 
 - `.github/workflows/receipt.yml`, triggers: `schedule` daily at `0 0 * * *` (08:00 Taipei), `workflow_dispatch`, and `push` to `main` touching `scripts/` or `config.json`.
-- `runs-on: ubuntu-latest`, `actions/checkout@v4`, then the runner's own `python3` (stdlib only, so no `setup-python`; avoids the version drift that broke github-stats). Unit tests run before the reprint.
+- `runs-on: ubuntu-latest`, `actions/checkout@v5`, then the runner's own `python3` (stdlib only, so no `setup-python`; avoids the version drift that broke github-stats). Unit tests run before the reprint.
 - Auth: secret `PROFILE_TOKEN`, a fine-grained or classic PAT with `repo` + `read:org`. The default `GITHUB_TOKEN` cannot see private repos outside this repo.
 - Commits `assets/` and `data/cache.json` back to `main` as `github-actions[bot]` with message `chore: reprint receipt`, only when something changed.
 
