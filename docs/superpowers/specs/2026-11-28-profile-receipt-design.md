@@ -14,7 +14,7 @@ Non-goals: blog "latest post" (comes later, once hyper.tw serves `/blog/feed.xml
 Everything is centered (`<div align="center">`).
 
 ```
-### Hyper Hu
+[dot-matrix wordmark: assets/title-{light,dark}.svg]
 Software engineer from Taiwan · CS @ NTU
 Ex-Google SWE Intern · building Sophion AI & OwoJudge     (org links)
 

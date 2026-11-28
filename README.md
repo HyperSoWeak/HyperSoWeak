@@ -1,6 +1,6 @@
 <div align="center">
 
-### Hyper Hu
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg"><img alt="Hyper Hu" src="assets/title-light.svg"></picture>
 
 Software engineer from Taiwan · CS @ NTU<br>
 Ex-Google SWE Intern · building [Sophion AI](https://github.com/Sophion-Team) & [OwoJudge](https://github.com/OwoJudge-Team)
