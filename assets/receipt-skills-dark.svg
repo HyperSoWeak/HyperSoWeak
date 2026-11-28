@@ -19,25 +19,25 @@ text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberatio
 <text x="190.0" y="68.0" text-anchor="middle" class="d">SKILLS · MERCHANT COPY</text>
 <line x1="28" y1="88.0" x2="352" y2="88.0" stroke-dasharray="4 4" class="rl"/>
 <text x="28" y="110.0" text-anchor="start" class="d">REPRINT #1380</text>
-<text x="352" y="110.0" text-anchor="end" class="d">2026-11-28 16:03 UTC</text>
+<text x="352" y="110.0" text-anchor="end" class="d">2026-11-28 16:23 UTC</text>
 <line x1="28" y1="124.0" x2="352" y2="124.0" stroke-dasharray="4 4" class="rl"/>
 <text x="28" y="146.0" text-anchor="start" class="d">LANGUAGES</text>
 <text x="28" y="166.0" text-anchor="start" class="">  TypeScript</text>
 <rect x="140" y="156.0" width="150" height="9" fill="url(#dots)"/>
 <rect x="140" y="156.0" width="150.0" height="9" class="ink"/>
-<text x="352" y="166.0" text-anchor="end" class="">25.7%</text>
+<text x="352" y="166.0" text-anchor="end" class="">25.5%</text>
 <text x="28" y="186.0" text-anchor="start" class="">  C++</text>
 <rect x="140" y="176.0" width="150" height="9" fill="url(#dots)"/>
 <rect x="140" y="176.0" width="138.0" height="9" class="ink"/>
-<text x="352" y="186.0" text-anchor="end" class="">23.6%</text>
+<text x="352" y="186.0" text-anchor="end" class="">23.5%</text>
 <text x="28" y="206.0" text-anchor="start" class="">  Python</text>
 <rect x="140" y="196.0" width="150" height="9" fill="url(#dots)"/>
-<rect x="140" y="196.0" width="112.0" height="9" class="ink"/>
-<text x="352" y="206.0" text-anchor="end" class="">19.2%</text>
+<rect x="140" y="196.0" width="116.0" height="9" class="ink"/>
+<text x="352" y="206.0" text-anchor="end" class="">19.7%</text>
 <text x="28" y="226.0" text-anchor="start" class="">  Shell</text>
 <rect x="140" y="216.0" width="150" height="9" fill="url(#dots)"/>
 <rect x="140" y="216.0" width="41.2" height="9" class="ink"/>
-<text x="352" y="226.0" text-anchor="end" class="">7.1%</text>
+<text x="352" y="226.0" text-anchor="end" class="">7.0%</text>
 <text x="28" y="246.0" text-anchor="start" class="">  JavaScript</text>
 <rect x="140" y="236.0" width="150" height="9" fill="url(#dots)"/>
 <rect x="140" y="236.0" width="35.3" height="9" class="ink"/>
