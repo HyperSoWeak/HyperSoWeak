@@ -39,7 +39,7 @@ Ex-Google SWE Intern · building Sophion AI & OwoJudge     (org links)
 - Paper stays light in both themes: light `#fbfaf5` / ink `#26241f` / dim `#8a867a`; dark `#e4e0d3` / ink `#1f1d18` / dim `#6f6b60`, shadow opacity 0.10 / 0.45.
 - Font: system mono stack (`ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace`), 13px, line height 20px. Title 22px bold, letter-spacing 2px.
 - Rows: label left, value right-aligned (`text-anchor="end"`). Section titles in dim color. Dashed rules between sections, double rule around the total.
-- Animation: the paper slides down in 30 steps over 2.4s like a printer feed; the skills copy starts 0.6s later. Disabled under `prefers-reduced-motion`.
+- Animation: the paper slides down in 30 steps over 2.4s like a printer feed; the skills copy starts after the first finishes (2.8s), as if one printer printed both. A README has no JS, so the animation cannot wait until a copy is scrolled into view. Disabled under `prefers-reduced-motion`.
 - Root `<svg>` uses `xml:space="preserve"`.
 
 ### Left: ACTIVITY · CUSTOMER COPY

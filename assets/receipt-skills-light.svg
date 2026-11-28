@@ -7,7 +7,7 @@
 text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;fill:#26241f}
 .d{fill:#8a867a} .h{font-size:22px;font-weight:700;letter-spacing:2px} .b{font-weight:700}
 .ink{fill:#26241f} .rl{stroke:#26241f;stroke-width:1}
-.p{animation:print 2.4s steps(30) 0.6s both}
+.p{animation:print 2.4s steps(30) 2.8s both}
 @keyframes print{from{transform:translateY(-574.0px)}to{transform:none}}
 @media (prefers-reduced-motion:reduce){.p{animation:none}}
 </style>

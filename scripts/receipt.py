@@ -442,7 +442,8 @@ def render(stats, out=ASSETS):
     height = max(r.y for r in parts.values()) + 14 + 2 * M + 4
     for theme, t in THEMES.items():
         for i, (key, r) in enumerate(parts.items()):
-            (out / f"receipt-{key}-{theme}.svg").write_text(paper_svg(t, r, height, i * 0.6))
+            # Second copy prints after the first finishes, like one printer; on phones they stack vertically.
+            (out / f"receipt-{key}-{theme}.svg").write_text(paper_svg(t, r, height, i * 2.8))
         for label in CONFIG["badges"]:
             (out / f"badge-{label}-{theme}.svg").write_text(badge_svg(t, label))
 
