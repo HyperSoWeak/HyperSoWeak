@@ -1,0 +1,1327 @@
+{
+ "repos": {
+  "00c6a45f710ebd62": {
+   "additions": 1826,
+   "commits": 9,
+   "deletions": 172,
+   "pushedAt": "2026-05-25T13:46:34Z"
+  },
+  "04148d04587cfb75": {
+   "additions": 3016,
+   "commits": 46,
+   "deletions": 572,
+   "pushedAt": "2026-11-28T11:10:55Z"
+  },
+  "04ebd2eca5a545cf": {
+   "additions": 1,
+   "commits": 1,
+   "deletions": 0,
+   "pushedAt": "2025-07-09T11:33:46Z"
+  },
+  "08071f2b9dbc92d5": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2022-08-07T06:22:30Z"
+  },
+  "084ea3cd31acedbf": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-04-24T05:11:22Z"
+  },
+  "0906c176c50613b0": {
+   "additions": 12116,
+   "commits": 34,
+   "deletions": 655,
+   "pushedAt": "2026-09-13T09:58:04Z"
+  },
+  "0cc9d5703055c8c0": {
+   "additions": 11676,
+   "commits": 4,
+   "deletions": 40,
+   "pushedAt": "2026-05-27T05:13:37Z"
+  },
+  "0ce10dfecdce91b6": {
+   "additions": 12086,
+   "commits": 8,
+   "deletions": 449,
+   "pushedAt": "2025-05-25T18:56:16Z"
+  },
+  "0e2361ea42d7ff11": {
+   "additions": 87462,
+   "commits": 43,
+   "deletions": 62834,
+   "pushedAt": "2025-12-13T20:41:35Z"
+  },
+  "0e5793653ffa7da7": {
+   "additions": 1643,
+   "commits": 26,
+   "deletions": 91,
+   "pushedAt": "2026-11-26T18:04:36Z"
+  },
+  "0e6acaebf11671b7": {
+   "additions": 7065,
+   "commits": 34,
+   "deletions": 1211,
+   "pushedAt": "2026-10-17T03:06:23Z"
+  },
+  "12708e4e6d00bd12": {
+   "additions": 4415,
+   "commits": 30,
+   "deletions": 0,
+   "pushedAt": "2025-06-20T12:39:40Z"
+  },
+  "130dbd1d51454616": {
+   "additions": 39274,
+   "commits": 17,
+   "deletions": 11495,
+   "pushedAt": "2024-03-30T13:30:35Z"
+  },
+  "1510adcc2c7d2c50": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-27T19:39:55Z"
+  },
+  "15b1dd198ac0dc86": {
+   "additions": 563,
+   "commits": 5,
+   "deletions": 354,
+   "pushedAt": "2026-05-10T08:13:53Z"
+  },
+  "16241ff04dca6624": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-06-28T05:01:24Z"
+  },
+  "163fd5cee2c8a6d8": {
+   "additions": 124,
+   "commits": 12,
+   "deletions": 74,
+   "pushedAt": "2025-11-17T09:49:31Z"
+  },
+  "1683478a5ccbbb9f": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-11-30T11:35:19Z"
+  },
+  "184b34ed238b5922": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2019-07-19T16:13:22Z"
+  },
+  "196f3e54fa534bdc": {
+   "additions": 9617,
+   "commits": 45,
+   "deletions": 7,
+   "pushedAt": "2025-02-09T13:00:17Z"
+  },
+  "1b2c0947aa381a7d": {
+   "additions": 32104,
+   "commits": 73,
+   "deletions": 15198,
+   "pushedAt": "2026-02-22T15:34:27Z"
+  },
+  "1bae252ffd15433a": {
+   "additions": 921,
+   "commits": 1,
+   "deletions": 183,
+   "pushedAt": "2026-04-13T03:55:15Z"
+  },
+  "1bcf9850a3a5ec22": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-05-29T08:01:06Z"
+  },
+  "1c500a32951c68e2": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2017-12-17T09:46:59Z"
+  },
+  "1deea9f9c3c027ff": {
+   "additions": 316,
+   "commits": 12,
+   "deletions": 126,
+   "pushedAt": "2026-09-17T14:20:47Z"
+  },
+  "1f044703ead5cfaa": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-12-26T07:45:06Z"
+  },
+  "1f63c01f879e731a": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-03-13T07:58:42Z"
+  },
+  "1f76fe36c40b82e7": {
+   "additions": 10157,
+   "commits": 4,
+   "deletions": 15,
+   "pushedAt": "2026-04-07T04:00:34Z"
+  },
+  "2121c649a4fb3c8e": {
+   "additions": 272743,
+   "commits": 1,
+   "deletions": 0,
+   "pushedAt": "2025-06-17T07:27:04Z"
+  },
+  "215169b5d21a486c": {
+   "additions": 16144,
+   "commits": 33,
+   "deletions": 7735,
+   "pushedAt": "2025-12-13T22:42:55Z"
+  },
+  "22832d3202c4c6ca": {
+   "additions": 1086,
+   "commits": 5,
+   "deletions": 38,
+   "pushedAt": "2025-07-09T17:31:29Z"
+  },
+  "231184a0822ec087": {
+   "additions": 6045,
+   "commits": 4,
+   "deletions": 592,
+   "pushedAt": "2025-04-25T16:12:05Z"
+  },
+  "24ee592e2f8eaa16": {
+   "additions": 2445,
+   "commits": 1,
+   "deletions": 0,
+   "pushedAt": "2026-10-27T04:58:11Z"
+  },
+  "254d83bff385783e": {
+   "additions": 3925,
+   "commits": 17,
+   "deletions": 207,
+   "pushedAt": "2025-06-15T15:29:40Z"
+  },
+  "257f8eebc7be54d6": {
+   "additions": 6476,
+   "commits": 52,
+   "deletions": 762,
+   "pushedAt": "2026-06-06T09:46:39Z"
+  },
+  "27c96bfdd153f2ac": {
+   "additions": 34497,
+   "commits": 88,
+   "deletions": 10465,
+   "pushedAt": "2026-11-28T13:39:23Z"
+  },
+  "2adab4e74cf1d999": {
+   "additions": 1119,
+   "commits": 1,
+   "deletions": 0,
+   "pushedAt": "2025-11-25T20:12:48Z"
+  },
+  "2de0d94933984c93": {
+   "additions": 7026,
+   "commits": 3,
+   "deletions": 128,
+   "pushedAt": "2025-04-21T16:56:54Z"
+  },
+  "2e2e5a39988cda97": {
+   "additions": 10177,
+   "commits": 26,
+   "deletions": 879,
+   "pushedAt": "2025-06-04T10:12:31Z"
+  },
+  "2ef2a5778dac14b5": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-06-10T12:50:17Z"
+  },
+  "2f916ef4476f075d": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-04-24T05:10:38Z"
+  },
+  "2ffcf5c8556827dd": {
+   "additions": 22749,
+   "commits": 84,
+   "deletions": 11992,
+   "pushedAt": "2026-04-11T01:03:27Z"
+  },
+  "320be6ba61420730": {
+   "additions": 10838,
+   "commits": 117,
+   "deletions": 3408,
+   "pushedAt": "2025-06-05T20:52:00Z"
+  },
+  "322114aca2791a92": {
+   "additions": 509,
+   "commits": 12,
+   "deletions": 284,
+   "pushedAt": "2025-04-26T17:45:01Z"
+  },
+  "350e8a1070e2470e": {
+   "additions": 11374,
+   "commits": 82,
+   "deletions": 2354,
+   "pushedAt": "2026-05-28T13:58:31Z"
+  },
+  "35881e9610868459": {
+   "additions": 636,
+   "commits": 2,
+   "deletions": 0,
+   "pushedAt": "2026-10-14T06:04:32Z"
+  },
+  "3733f723aba7081d": {
+   "additions": 11870,
+   "commits": 31,
+   "deletions": 946,
+   "pushedAt": "2026-08-15T11:39:28Z"
+  },
+  "37c26dae1cc1838b": {
+   "additions": 3386,
+   "commits": 88,
+   "deletions": 822,
+   "pushedAt": "2024-06-09T22:25:13Z"
+  },
+  "39feb4aedeaa0820": {
+   "additions": 68826,
+   "commits": 15,
+   "deletions": 3479,
+   "pushedAt": "2026-04-15T15:01:22Z"
+  },
+  "3edbe1a6a91f55a0": {
+   "additions": 14099,
+   "commits": 45,
+   "deletions": 2668,
+   "pushedAt": "2026-04-27T09:20:48Z"
+  },
+  "413d388a242d090b": {
+   "additions": 678,
+   "commits": 6,
+   "deletions": 416,
+   "pushedAt": "2024-12-24T18:35:56Z"
+  },
+  "449fae5aebcdfdbd": {
+   "additions": 58,
+   "commits": 2,
+   "deletions": 1,
+   "pushedAt": "2025-03-13T16:04:35Z"
+  },
+  "450ac828b910c5a1": {
+   "additions": 69931,
+   "commits": 210,
+   "deletions": 8769,
+   "pushedAt": "2026-03-09T17:16:48Z"
+  },
+  "49c610fa21ea567f": {
+   "additions": 1586,
+   "commits": 30,
+   "deletions": 48,
+   "pushedAt": "2025-06-20T12:39:56Z"
+  },
+  "4a55a6c484283d3d": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2022-08-07T06:21:06Z"
+  },
+  "4b931392d2b53240": {
+   "additions": 725,
+   "commits": 7,
+   "deletions": 121,
+   "pushedAt": "2026-11-14T18:18:07Z"
+  },
+  "4de38d5d65a26179": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-04-21T04:46:28Z"
+  },
+  "50f7e8790569c234": {
+   "additions": 2687,
+   "commits": 35,
+   "deletions": 1179,
+   "pushedAt": "2024-05-26T15:23:29Z"
+  },
+  "510224bd15151a95": {
+   "additions": 36770,
+   "commits": 180,
+   "deletions": 8164,
+   "pushedAt": "2026-11-19T16:38:55Z"
+  },
+  "514a4f7a5922f93f": {
+   "additions": 16375,
+   "commits": 39,
+   "deletions": 7804,
+   "pushedAt": "2025-12-14T16:59:24Z"
+  },
+  "53184bf9e87d5669": {
+   "additions": 47,
+   "commits": 2,
+   "deletions": 11,
+   "pushedAt": "2025-04-29T10:55:45Z"
+  },
+  "545723d37624086b": {
+   "additions": 30191,
+   "commits": 39,
+   "deletions": 23701,
+   "pushedAt": "2025-12-30T15:56:05Z"
+  },
+  "564c83624f656242": {
+   "additions": 89,
+   "commits": 2,
+   "deletions": 66,
+   "pushedAt": "2026-05-15T12:52:58Z"
+  },
+  "58dd10d267599fdd": {
+   "additions": 8086,
+   "commits": 22,
+   "deletions": 1594,
+   "pushedAt": "2026-02-17T12:48:53Z"
+  },
+  "5a92d34fbf6443e2": {
+   "additions": 358,
+   "commits": 8,
+   "deletions": 401,
+   "pushedAt": "2024-12-23T09:10:53Z"
+  },
+  "5b27e7268be26c5b": {
+   "additions": 1908,
+   "commits": 38,
+   "deletions": 888,
+   "pushedAt": "2024-03-10T12:21:36Z"
+  },
+  "5c9357a6a2453f1d": {
+   "additions": 6875,
+   "commits": 10,
+   "deletions": 185,
+   "pushedAt": "2025-10-08T14:27:19Z"
+  },
+  "5f04e5bd70257b70": {
+   "additions": 6,
+   "commits": 2,
+   "deletions": 4,
+   "pushedAt": "2025-09-18T17:45:23Z"
+  },
+  "61aac9c83aa6c667": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-09-07T16:45:50Z"
+  },
+  "620290406b1e100c": {
+   "additions": 2296,
+   "commits": 1,
+   "deletions": 0,
+   "pushedAt": "2023-12-25T12:03:31Z"
+  },
+  "62897778ff80a0aa": {
+   "additions": 624,
+   "commits": 6,
+   "deletions": 109,
+   "pushedAt": "2025-11-03T17:22:58Z"
+  },
+  "6400c4582ff06230": {
+   "additions": 40914,
+   "commits": 38,
+   "deletions": 14083,
+   "pushedAt": "2025-05-27T05:12:59Z"
+  },
+  "659c8cc7dc1bd520": {
+   "additions": 20046,
+   "commits": 62,
+   "deletions": 13126,
+   "pushedAt": "2026-01-03T00:44:54Z"
+  },
+  "674d10aef1e0dbb7": {
+   "additions": 24780,
+   "commits": 80,
+   "deletions": 15847,
+   "pushedAt": "2026-01-31T23:54:45Z"
+  },
+  "679ad3daf2e75950": {
+   "additions": 1699,
+   "commits": 41,
+   "deletions": 1605,
+   "pushedAt": "2026-11-28T14:56:58Z"
+  },
+  "688839ebcb0069ac": {
+   "additions": 7482,
+   "commits": 31,
+   "deletions": 3415,
+   "pushedAt": "2025-04-17T02:21:08Z"
+  },
+  "6a42a7db526c975f": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-03-12T12:20:52Z"
+  },
+  "6b220ea6cf6495a5": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-05-27T04:57:05Z"
+  },
+  "6c10357a2819f222": {
+   "additions": 2301,
+   "commits": 19,
+   "deletions": 571,
+   "pushedAt": "2024-03-19T07:56:16Z"
+  },
+  "6c9561e6078051e8": {
+   "additions": 143,
+   "commits": 1,
+   "deletions": 50,
+   "pushedAt": "2025-11-25T06:26:33Z"
+  },
+  "6d633d393c9e7cf5": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-01-03T21:15:35Z"
+  },
+  "6f45a94b6903991c": {
+   "additions": 1056,
+   "commits": 7,
+   "deletions": 40,
+   "pushedAt": "2026-01-03T19:25:25Z"
+  },
+  "7037d0c5f915c68d": {
+   "additions": 520823,
+   "commits": 82,
+   "deletions": 137849,
+   "pushedAt": "2025-12-29T14:31:24Z"
+  },
+  "72f7377ae121d82b": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-07-13T15:02:37Z"
+  },
+  "734dbc1a231e8e00": {
+   "additions": 39701,
+   "commits": 30,
+   "deletions": 36683,
+   "pushedAt": "2024-12-14T20:44:18Z"
+  },
+  "749688719904dd58": {
+   "additions": 216,
+   "commits": 3,
+   "deletions": 48,
+   "pushedAt": "2023-11-19T22:48:21Z"
+  },
+  "74dcf7cd544ea0d9": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-07-20T12:30:55Z"
+  },
+  "752101b9b10709c4": {
+   "additions": 20339,
+   "commits": 44,
+   "deletions": 11914,
+   "pushedAt": "2026-03-27T12:06:21Z"
+  },
+  "775abcbb91a0c196": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-04-30T13:59:40Z"
+  },
+  "78d8cdf43ee3c1cc": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-02-17T06:08:34Z"
+  },
+  "78dcebcf2679f0e7": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-02-18T04:37:04Z"
+  },
+  "78ea6c818e7f80b3": {
+   "additions": 111,
+   "commits": 2,
+   "deletions": 0,
+   "pushedAt": "2024-03-14T04:30:49Z"
+  },
+  "79f9f9aff25b9c28": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-06-23T10:13:57Z"
+  },
+  "7d0c9810d3099e4e": {
+   "additions": 35270,
+   "commits": 5,
+   "deletions": 12822,
+   "pushedAt": "2026-01-08T12:01:35Z"
+  },
+  "8021782e988bcbd7": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-04-20T12:27:38Z"
+  },
+  "81014684d618f35e": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-05-27T03:34:48Z"
+  },
+  "825449b3d017ffcf": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-04-02T10:27:34Z"
+  },
+  "8297ed64bbae7c01": {
+   "additions": 71963,
+   "commits": 14,
+   "deletions": 442,
+   "pushedAt": "2026-04-22T14:33:46Z"
+  },
+  "837c10bbec9d4a7f": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-03-27T06:44:25Z"
+  },
+  "83f082a8b44a4fcb": {
+   "additions": 50797,
+   "commits": 38,
+   "deletions": 240,
+   "pushedAt": "2024-12-23T04:21:02Z"
+  },
+  "84864e31f71ad5fe": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-07-17T09:24:53Z"
+  },
+  "84e0c39afe1242fe": {
+   "additions": 16478,
+   "commits": 95,
+   "deletions": 8701,
+   "pushedAt": "2026-01-04T17:01:21Z"
+  },
+  "853c3c97db38d73b": {
+   "additions": 640,
+   "commits": 4,
+   "deletions": 236,
+   "pushedAt": "2024-10-11T03:44:51Z"
+  },
+  "85896cc7ee469fc8": {
+   "additions": 18,
+   "commits": 2,
+   "deletions": 0,
+   "pushedAt": "2025-03-29T19:32:52Z"
+  },
+  "859b850f96b2835f": {
+   "additions": 5663,
+   "commits": 41,
+   "deletions": 3680,
+   "pushedAt": "2024-03-08T14:53:49Z"
+  },
+  "87c7ad5d853a7afe": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-03-12T11:41:12Z"
+  },
+  "88e077978f9ed1f7": {
+   "additions": 594,
+   "commits": 2,
+   "deletions": 0,
+   "pushedAt": "2025-03-25T17:49:19Z"
+  },
+  "8b9f2423211598fb": {
+   "additions": 603,
+   "commits": 13,
+   "deletions": 79,
+   "pushedAt": "2024-10-21T09:45:03Z"
+  },
+  "8e1489717726f06d": {
+   "additions": 236870,
+   "commits": 22,
+   "deletions": 4114,
+   "pushedAt": "2026-06-05T12:59:09Z"
+  },
+  "8e79511d5da76c9d": {
+   "additions": 498,
+   "commits": 5,
+   "deletions": 95,
+   "pushedAt": "2026-09-03T09:35:25Z"
+  },
+  "8f7f14db29f3a0d5": {
+   "additions": 897,
+   "commits": 8,
+   "deletions": 21,
+   "pushedAt": "2025-12-23T01:15:42Z"
+  },
+  "902c9d4f660ab567": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-14T07:00:25Z"
+  },
+  "91be66d3fe5afa45": {
+   "additions": 10156,
+   "commits": 30,
+   "deletions": 1056,
+   "pushedAt": "2024-12-14T21:42:12Z"
+  },
+  "928db50cbd838095": {
+   "additions": 1555,
+   "commits": 14,
+   "deletions": 355,
+   "pushedAt": "2024-10-31T14:19:32Z"
+  },
+  "93f21e686a73d42e": {
+   "additions": 1509,
+   "commits": 2,
+   "deletions": 0,
+   "pushedAt": "2026-05-23T08:32:07Z"
+  },
+  "97076a3efb035f22": {
+   "additions": 401,
+   "commits": 4,
+   "deletions": 47,
+   "pushedAt": "2024-01-29T16:18:19Z"
+  },
+  "97d2565557261346": {
+   "additions": 2413,
+   "commits": 31,
+   "deletions": 586,
+   "pushedAt": "2026-07-11T16:26:38Z"
+  },
+  "986bab961a2e25b1": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-11T03:33:46Z"
+  },
+  "98acb5ddec20ba80": {
+   "additions": 62598,
+   "commits": 171,
+   "deletions": 14207,
+   "pushedAt": "2026-11-26T14:28:09Z"
+  },
+  "9b9f2677886728ea": {
+   "additions": 1987,
+   "commits": 13,
+   "deletions": 1261,
+   "pushedAt": "2026-11-28T15:43:48Z"
+  },
+  "9d21ef61f27252a4": {
+   "additions": 10771,
+   "commits": 26,
+   "deletions": 85045,
+   "pushedAt": "2025-07-08T18:14:41Z"
+  },
+  "9dba65c1b8c17ce7": {
+   "additions": 15250,
+   "commits": 5,
+   "deletions": 204,
+   "pushedAt": "2026-05-26T04:52:59Z"
+  },
+  "9dcef5c43d86e349": {
+   "additions": 419,
+   "commits": 5,
+   "deletions": 17,
+   "pushedAt": "2025-11-06T21:19:18Z"
+  },
+  "9ead357e91380137": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-08-15T08:57:40Z"
+  },
+  "9f8b990a7b298548": {
+   "additions": 2804,
+   "commits": 22,
+   "deletions": 929,
+   "pushedAt": "2024-08-06T18:46:34Z"
+  },
+  "a1ce90553c6efa79": {
+   "additions": 811392,
+   "commits": 13,
+   "deletions": 404471,
+   "pushedAt": "2025-09-26T11:35:23Z"
+  },
+  "a2cdb2471b30e657": {
+   "additions": 79075,
+   "commits": 635,
+   "deletions": 38241,
+   "pushedAt": "2026-11-04T08:59:10Z"
+  },
+  "a2e44bdcbb1eb347": {
+   "additions": 10,
+   "commits": 1,
+   "deletions": 4,
+   "pushedAt": "2024-09-16T14:00:56Z"
+  },
+  "a586949aaf6b6268": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-10-05T07:48:10Z"
+  },
+  "a592142c917ed7a5": {
+   "additions": 14100,
+   "commits": 33,
+   "deletions": 6217,
+   "pushedAt": "2026-01-25T22:12:25Z"
+  },
+  "a78c662d2524290c": {
+   "additions": 11443,
+   "commits": 16,
+   "deletions": 5750,
+   "pushedAt": "2026-01-29T21:11:09Z"
+  },
+  "a96b78a64e30faea": {
+   "additions": 12007,
+   "commits": 33,
+   "deletions": 655,
+   "pushedAt": "2026-07-28T15:14:20Z"
+  },
+  "a97ea20dc995806a": {
+   "additions": 13712,
+   "commits": 11,
+   "deletions": 98,
+   "pushedAt": "2025-03-30T13:08:28Z"
+  },
+  "a9aca72f18cc6ad1": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-01-08T09:41:00Z"
+  },
+  "abae3ddf4a8fc954": {
+   "additions": 301,
+   "commits": 5,
+   "deletions": 58,
+   "pushedAt": "2025-01-30T18:03:07Z"
+  },
+  "ac0ca30488bf2bb9": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-06-08T17:48:17Z"
+  },
+  "ac8677b3ed5fa3ce": {
+   "additions": 856625,
+   "commits": 10,
+   "deletions": 390,
+   "pushedAt": "2026-03-11T05:24:17Z"
+  },
+  "ace96ba7a0ae9c96": {
+   "additions": 4677,
+   "commits": 11,
+   "deletions": 451,
+   "pushedAt": "2026-02-28T22:17:12Z"
+  },
+  "af9123d62b79edb9": {
+   "additions": 8836,
+   "commits": 55,
+   "deletions": 1334,
+   "pushedAt": "2024-12-11T06:16:47Z"
+  },
+  "af9e815d179eed4a": {
+   "additions": 822,
+   "commits": 9,
+   "deletions": 147,
+   "pushedAt": "2024-07-23T13:03:15Z"
+  },
+  "b2b9a1cb9c1b9c1f": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-06-12T16:22:58Z"
+  },
+  "b3da1703230776ae": {
+   "additions": 27466,
+   "commits": 42,
+   "deletions": 1571,
+   "pushedAt": "2026-09-15T13:15:10Z"
+  },
+  "b42acf84b3344707": {
+   "additions": 1396,
+   "commits": 22,
+   "deletions": 714,
+   "pushedAt": "2026-03-23T18:30:04Z"
+  },
+  "b4bb6ba1591bc179": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-07-24T01:24:20Z"
+  },
+  "b7bb192ae7077e95": {
+   "additions": 3449,
+   "commits": 3,
+   "deletions": 1,
+   "pushedAt": "2026-02-06T03:17:11Z"
+  },
+  "b86f5de41fc6667a": {
+   "additions": 16693,
+   "commits": 14,
+   "deletions": 221,
+   "pushedAt": "2025-03-31T23:59:26Z"
+  },
+  "b91eb33190c1a13e": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-03-06T12:02:52Z"
+  },
+  "b950ff5f90d8c8a3": {
+   "additions": 1816,
+   "commits": 8,
+   "deletions": 880,
+   "pushedAt": "2025-05-07T07:07:15Z"
+  },
+  "b98aa9452cbb2953": {
+   "additions": 13578,
+   "commits": 31,
+   "deletions": 3225,
+   "pushedAt": "2026-10-04T19:12:04Z"
+  },
+  "b98e3a26c3bcb7ec": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2022-08-07T06:19:36Z"
+  },
+  "ba3c2bc2159cfc12": {
+   "additions": 128808,
+   "commits": 12,
+   "deletions": 2773,
+   "pushedAt": "2025-02-13T13:25:54Z"
+  },
+  "bac76bc64f51f9c2": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-03-30T13:34:03Z"
+  },
+  "be0d7f4edb77d244": {
+   "additions": 167,
+   "commits": 1,
+   "deletions": 2,
+   "pushedAt": "2026-06-14T11:39:12Z"
+  },
+  "c1770307bbeb627a": {
+   "additions": 2990,
+   "commits": 23,
+   "deletions": 1343,
+   "pushedAt": "2026-01-07T18:17:15Z"
+  },
+  "c18036da5100f862": {
+   "additions": 25572,
+   "commits": 226,
+   "deletions": 6319,
+   "pushedAt": "2026-06-05T08:55:53Z"
+  },
+  "c18090951c75c24e": {
+   "additions": 17379,
+   "commits": 79,
+   "deletions": 8303,
+   "pushedAt": "2026-01-27T15:05:52Z"
+  },
+  "c4cd7f3de50d1998": {
+   "additions": 2905,
+   "commits": 13,
+   "deletions": 497,
+   "pushedAt": "2025-01-02T17:45:59Z"
+  },
+  "c6bc11589e5f43e8": {
+   "additions": 5948,
+   "commits": 14,
+   "deletions": 837,
+   "pushedAt": "2026-02-01T06:28:06Z"
+  },
+  "caadb50d1b767479": {
+   "additions": 1690,
+   "commits": 22,
+   "deletions": 156,
+   "pushedAt": "2025-07-14T14:15:54Z"
+  },
+  "cc2444b14f63d73f": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-02T07:07:57Z"
+  },
+  "cc7033e45ffe4a3f": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-03-25T09:04:49Z"
+  },
+  "cf62d574ee5e79c6": {
+   "additions": 5494,
+   "commits": 8,
+   "deletions": 2200,
+   "pushedAt": "2026-04-27T10:36:26Z"
+  },
+  "d0bd425abb1036d2": {
+   "additions": 716,
+   "commits": 3,
+   "deletions": 36,
+   "pushedAt": "2025-11-27T16:37:10Z"
+  },
+  "d0c7d61174f93525": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-01T02:20:00Z"
+  },
+  "d0c9e30d0111af1f": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2026-05-16T02:15:36Z"
+  },
+  "d0d6d037a0c177d1": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-06-05T08:52:26Z"
+  },
+  "d0f34aef9d9ebca1": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-17T13:18:05Z"
+  },
+  "d6f76dc57467abcc": {
+   "additions": 68,
+   "commits": 1,
+   "deletions": 0,
+   "pushedAt": "2025-04-27T17:31:53Z"
+  },
+  "d73c6133c72be078": {
+   "additions": 648,
+   "commits": 38,
+   "deletions": 184,
+   "pushedAt": "2024-08-06T18:43:08Z"
+  },
+  "dab4a03fa39f22bc": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-28T02:11:35Z"
+  },
+  "dbeffa8e201c0403": {
+   "additions": 14875,
+   "commits": 3,
+   "deletions": 6346,
+   "pushedAt": "2025-06-11T18:26:58Z"
+  },
+  "de08e5ddcb452983": {
+   "additions": 27158,
+   "commits": 24,
+   "deletions": 5707,
+   "pushedAt": "2024-05-01T13:33:07Z"
+  },
+  "df96d5f06bdb7de1": {
+   "additions": 1678,
+   "commits": 24,
+   "deletions": 534,
+   "pushedAt": "2024-03-04T16:35:28Z"
+  },
+  "e021b53101bdb9b2": {
+   "additions": 10917,
+   "commits": 23,
+   "deletions": 1531,
+   "pushedAt": "2026-01-06T17:55:29Z"
+  },
+  "e0ccd8971c6eb46a": {
+   "additions": 5869,
+   "commits": 12,
+   "deletions": 249,
+   "pushedAt": "2024-10-11T02:31:44Z"
+  },
+  "e14492a3b270f2bd": {
+   "additions": 112,
+   "commits": 1,
+   "deletions": 76,
+   "pushedAt": "2026-07-10T07:08:36Z"
+  },
+  "e2ff4c241e5ec504": {
+   "additions": 2381,
+   "commits": 24,
+   "deletions": 496,
+   "pushedAt": "2025-03-18T09:18:01Z"
+  },
+  "e34dcff6a11b75e1": {
+   "additions": 3294,
+   "commits": 18,
+   "deletions": 2774,
+   "pushedAt": "2024-11-12T11:16:29Z"
+  },
+  "e47744ab1c17cea7": {
+   "additions": 1219,
+   "commits": 14,
+   "deletions": 1093,
+   "pushedAt": "2025-01-28T19:04:01Z"
+  },
+  "e49608d4ffe9de2d": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-08-17T06:46:43Z"
+  },
+  "e7beb1d06f6524a1": {
+   "additions": 5826,
+   "commits": 19,
+   "deletions": 434,
+   "pushedAt": "2026-09-30T14:39:12Z"
+  },
+  "e81efee20a556382": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-06-15T10:08:58Z"
+  },
+  "e83258384e43e0db": {
+   "additions": 11,
+   "commits": 1,
+   "deletions": 0,
+   "pushedAt": "2024-05-11T14:19:18Z"
+  },
+  "e8a000753f76d65e": {
+   "additions": 8453,
+   "commits": 3,
+   "deletions": 7,
+   "pushedAt": "2026-04-15T13:02:15Z"
+  },
+  "e9a42b9436fbee01": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-12-20T00:21:05Z"
+  },
+  "ea1989dcc8ec8719": {
+   "additions": 7145,
+   "commits": 43,
+   "deletions": 1212,
+   "pushedAt": "2026-11-21T19:08:35Z"
+  },
+  "eae331508942f414": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-01-05T10:18:27Z"
+  },
+  "ef0921208b346baf": {
+   "additions": 19512,
+   "commits": 8,
+   "deletions": 10780,
+   "pushedAt": "2026-03-30T12:00:33Z"
+  },
+  "ef585dec86dc0183": {
+   "additions": 20970,
+   "commits": 34,
+   "deletions": 850,
+   "pushedAt": "2024-07-05T13:27:45Z"
+  },
+  "f027106bd84d7c27": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2021-10-23T04:22:21Z"
+  },
+  "f198bc3e011513ee": {
+   "additions": 19477,
+   "commits": 4,
+   "deletions": 35,
+   "pushedAt": "2024-06-16T15:25:52Z"
+  },
+  "f3bccd2c21e7b656": {
+   "additions": 979,
+   "commits": 7,
+   "deletions": 73,
+   "pushedAt": "2025-01-28T14:23:21Z"
+  },
+  "f842697c1d2a025f": {
+   "additions": 283,
+   "commits": 3,
+   "deletions": 87,
+   "pushedAt": "2024-12-07T18:16:46Z"
+  },
+  "f87b6aa15a5ee53c": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-05-06T11:44:01Z"
+  },
+  "f8bd32b923596c14": {
+   "additions": 40,
+   "commits": 1,
+   "deletions": 18,
+   "pushedAt": "2025-10-08T07:14:19Z"
+  },
+  "f90f1a558ac8642e": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2025-07-20T08:38:34Z"
+  },
+  "f9444953ac612c08": {
+   "additions": 366,
+   "commits": 22,
+   "deletions": 124,
+   "pushedAt": "2026-11-28T15:55:23Z"
+  },
+  "fa77ff2f732e4862": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2023-05-04T03:21:27Z"
+  },
+  "fade63926a394a7c": {
+   "additions": 18641,
+   "commits": 3,
+   "deletions": 5,
+   "pushedAt": "2024-05-11T08:00:19Z"
+  },
+  "fb343dfa1ea067e1": {
+   "additions": 8690,
+   "commits": 4,
+   "deletions": 441,
+   "pushedAt": "2025-07-17T09:47:12Z"
+  },
+  "fb5be25ca7cece4b": {
+   "additions": 7448,
+   "commits": 7,
+   "deletions": 147,
+   "pushedAt": "2025-12-11T16:05:32Z"
+  },
+  "fb8c9cef30323bb6": {
+   "additions": 1295,
+   "commits": 12,
+   "deletions": 399,
+   "pushedAt": "2024-07-05T13:29:43Z"
+  },
+  "fc716d2a52cf97c6": {
+   "additions": 8264,
+   "commits": 13,
+   "deletions": 228,
+   "pushedAt": "2026-06-11T14:42:54Z"
+  },
+  "fd0f885112b0a3a2": {
+   "additions": 0,
+   "commits": 0,
+   "deletions": 0,
+   "pushedAt": "2024-05-27T04:00:18Z"
+  }
+ },
+ "stats": {
+  "additions": 4394093,
+  "commits": 4481,
+  "created": "2023-02-17",
+  "deletions": 1083788,
+  "followers": 34,
+  "generated": "2026-11-28T16:03+00:00",
+  "languages": [
+   [
+    "TypeScript",
+    25.68938206555082
+   ],
+   [
+    "C++",
+    23.63775514153365
+   ],
+   [
+    "Python",
+    19.179070497329292
+   ],
+   [
+    "Shell",
+    7.056909829727413
+   ],
+   [
+    "JavaScript",
+    6.040010238588799
+   ],
+   [
+    "GDScript",
+    4.325414688056566
+   ]
+  ],
+  "longest": 33,
+  "prs": 130,
+  "ratings": {
+   "atcoder": 1316,
+   "codeforces": 1998,
+   "leetcode": 1795
+  },
+  "stars": 101,
+  "streak": 5,
+  "this_year": 2681,
+  "total": 5249,
+  "weeks": [
+   66,
+   47,
+   17,
+   92,
+   115,
+   2,
+   65,
+   65,
+   23,
+   1,
+   15,
+   31,
+   41,
+   154,
+   68,
+   93,
+   89,
+   81,
+   26,
+   117,
+   137,
+   106,
+   98,
+   152,
+   32,
+   45,
+   49,
+   4,
+   1,
+   7,
+   15,
+   1,
+   0,
+   2,
+   4,
+   44,
+   19,
+   10,
+   29,
+   284,
+   46,
+   12,
+   33,
+   8,
+   21,
+   230,
+   84,
+   36,
+   26,
+   74,
+   27,
+   0
+  ]
+ }
+}

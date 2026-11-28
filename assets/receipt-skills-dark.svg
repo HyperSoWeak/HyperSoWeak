@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="404" height="602.0" viewBox="0 0 404 602.0">
+<defs>
+<pattern id="dots" width="3" height="3" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#6f6b60"/></pattern>
+<clipPath id="slot"><rect width="404" height="602.0"/></clipPath>
+</defs>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:13px;fill:#1f1d18}
+.d{fill:#6f6b60} .h{font-size:22px;font-weight:700;letter-spacing:2px} .b{font-weight:700}
+.ink{fill:#1f1d18} .rl{stroke:#1f1d18;stroke-width:1}
+.p{animation:print 2.4s steps(30) 0.6s both}
+@keyframes print{from{transform:translateY(-574.0px)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.p{animation:none}}
+</style>
+<g clip-path="url(#slot)"><g class="p">
+<g transform="translate(12,16)"><path d="M0,0 L0,0 L5,6 L10,0 L15,6 L20,0 L25,6 L30,0 L35,6 L40,0 L45,6 L50,0 L55,6 L60,0 L65,6 L70,0 L75,6 L80,0 L85,6 L90,0 L95,6 L100,0 L105,6 L110,0 L115,6 L120,0 L125,6 L130,0 L135,6 L140,0 L145,6 L150,0 L155,6 L160,0 L165,6 L170,0 L175,6 L180,0 L185,6 L190,0 L195,6 L200,0 L205,6 L210,0 L215,6 L220,0 L225,6 L230,0 L235,6 L240,0 L245,6 L250,0 L255,6 L260,0 L265,6 L270,0 L275,6 L280,0 L285,6 L290,0 L295,6 L300,0 L305,6 L310,0 L315,6 L320,0 L325,6 L330,0 L335,6 L340,0 L345,6 L350,0 L355,6 L360,0 L365,6 L370,0 L375,6 L380,0 L380,574.0 L375,568.0 L370,574.0 L365,568.0 L360,574.0 L355,568.0 L350,574.0 L345,568.0 L340,574.0 L335,568.0 L330,574.0 L325,568.0 L320,574.0 L315,568.0 L310,574.0 L305,568.0 L300,574.0 L295,568.0 L290,574.0 L285,568.0 L280,574.0 L275,568.0 L270,574.0 L265,568.0 L260,574.0 L255,568.0 L250,574.0 L245,568.0 L240,574.0 L235,568.0 L230,574.0 L225,568.0 L220,574.0 L215,568.0 L210,574.0 L205,568.0 L200,574.0 L195,568.0 L190,574.0 L185,568.0 L180,574.0 L175,568.0 L170,574.0 L165,568.0 L160,574.0 L155,568.0 L150,574.0 L145,568.0 L140,574.0 L135,568.0 L130,574.0 L125,568.0 L120,574.0 L115,568.0 L110,574.0 L105,568.0 L100,574.0 L95,568.0 L90,574.0 L85,568.0 L80,574.0 L75,568.0 L70,574.0 L65,568.0 L60,574.0 L55,568.0 L50,574.0 L45,568.0 L40,574.0 L35,568.0 L30,574.0 L25,568.0 L20,574.0 L15,568.0 L10,574.0 L5,568.0 L0,574.0 Z" fill="#000" opacity="0.45"/></g>
+<g transform="translate(12,12)">
+<path d="M0,0 L0,0 L5,6 L10,0 L15,6 L20,0 L25,6 L30,0 L35,6 L40,0 L45,6 L50,0 L55,6 L60,0 L65,6 L70,0 L75,6 L80,0 L85,6 L90,0 L95,6 L100,0 L105,6 L110,0 L115,6 L120,0 L125,6 L130,0 L135,6 L140,0 L145,6 L150,0 L155,6 L160,0 L165,6 L170,0 L175,6 L180,0 L185,6 L190,0 L195,6 L200,0 L205,6 L210,0 L215,6 L220,0 L225,6 L230,0 L235,6 L240,0 L245,6 L250,0 L255,6 L260,0 L265,6 L270,0 L275,6 L280,0 L285,6 L290,0 L295,6 L300,0 L305,6 L310,0 L315,6 L320,0 L325,6 L330,0 L335,6 L340,0 L345,6 L350,0 L355,6 L360,0 L365,6 L370,0 L375,6 L380,0 L380,574.0 L375,568.0 L370,574.0 L365,568.0 L360,574.0 L355,568.0 L350,574.0 L345,568.0 L340,574.0 L335,568.0 L330,574.0 L325,568.0 L320,574.0 L315,568.0 L310,574.0 L305,568.0 L300,574.0 L295,568.0 L290,574.0 L285,568.0 L280,574.0 L275,568.0 L270,574.0 L265,568.0 L260,574.0 L255,568.0 L250,574.0 L245,568.0 L240,574.0 L235,568.0 L230,574.0 L225,568.0 L220,574.0 L215,568.0 L210,574.0 L205,568.0 L200,574.0 L195,568.0 L190,574.0 L185,568.0 L180,574.0 L175,568.0 L170,574.0 L165,568.0 L160,574.0 L155,568.0 L150,574.0 L145,568.0 L140,574.0 L135,568.0 L130,574.0 L125,568.0 L120,574.0 L115,568.0 L110,574.0 L105,568.0 L100,574.0 L95,568.0 L90,574.0 L85,568.0 L80,574.0 L75,568.0 L70,574.0 L65,568.0 L60,574.0 L55,568.0 L50,574.0 L45,568.0 L40,574.0 L35,568.0 L30,574.0 L25,568.0 L20,574.0 L15,568.0 L10,574.0 L5,568.0 L0,574.0 Z" fill="#e4e0d3"/>
+<text x="190.0" y="44" text-anchor="middle" class="h">HYPER HU</text>
+<text x="190.0" y="68.0" text-anchor="middle" class="d">SKILLS · MERCHANT COPY</text>
+<line x1="28" y1="88.0" x2="352" y2="88.0" stroke-dasharray="4 4" class="rl"/>
+<text x="28" y="110.0" text-anchor="start" class="d">REPRINT #1380</text>
+<text x="352" y="110.0" text-anchor="end" class="d">2026-11-28 16:03 UTC</text>
+<line x1="28" y1="124.0" x2="352" y2="124.0" stroke-dasharray="4 4" class="rl"/>
+<text x="28" y="146.0" text-anchor="start" class="d">LANGUAGES</text>
+<text x="28" y="166.0" text-anchor="start" class="">  TypeScript</text>
+<rect x="140" y="156.0" width="150" height="9" fill="url(#dots)"/>
+<rect x="140" y="156.0" width="150.0" height="9" class="ink"/>
+<text x="352" y="166.0" text-anchor="end" class="">25.7%</text>
+<text x="28" y="186.0" text-anchor="start" class="">  C++</text>
+<rect x="140" y="176.0" width="150" height="9" fill="url(#dots)"/>
+<rect x="140" y="176.0" width="138.0" height="9" class="ink"/>
+<text x="352" y="186.0" text-anchor="end" class="">23.6%</text>
+<text x="28" y="206.0" text-anchor="start" class="">  Python</text>
+<rect x="140" y="196.0" width="150" height="9" fill="url(#dots)"/>
+<rect x="140" y="196.0" width="112.0" height="9" class="ink"/>
+<text x="352" y="206.0" text-anchor="end" class="">19.2%</text>
+<text x="28" y="226.0" text-anchor="start" class="">  Shell</text>
+<rect x="140" y="216.0" width="150" height="9" fill="url(#dots)"/>
+<rect x="140" y="216.0" width="41.2" height="9" class="ink"/>
+<text x="352" y="226.0" text-anchor="end" class="">7.1%</text>
+<text x="28" y="246.0" text-anchor="start" class="">  JavaScript</text>
+<rect x="140" y="236.0" width="150" height="9" fill="url(#dots)"/>
+<rect x="140" y="236.0" width="35.3" height="9" class="ink"/>
+<text x="352" y="246.0" text-anchor="end" class="">6.0%</text>
+<text x="28" y="266.0" text-anchor="start" class="">  GDScript</text>
+<rect x="140" y="256.0" width="150" height="9" fill="url(#dots)"/>
+<rect x="140" y="256.0" width="25.3" height="9" class="ink"/>
+<text x="352" y="266.0" text-anchor="end" class="">4.3%</text>
+<line x1="28" y1="280.0" x2="352" y2="280.0" stroke-dasharray="4 4" class="rl"/>
+<text x="28" y="302.0" text-anchor="start" class="d">RATINGS</text>
+<text x="28" y="322.0" text-anchor="start" class="">  CODEFORCES</text>
+<text x="352" y="322.0" text-anchor="end" class="">1998</text>
+<text x="28" y="342.0" text-anchor="start" class="">  ATCODER</text>
+<text x="352" y="342.0" text-anchor="end" class="">1316</text>
+<text x="28" y="362.0" text-anchor="start" class="">  LEETCODE</text>
+<text x="352" y="362.0" text-anchor="end" class="">1795</text>
+<line x1="28" y1="376.0" x2="352" y2="376.0" stroke-dasharray="4 4" class="rl"/>
+<text x="28" y="398.0" text-anchor="start" class="d">STACK</text>
+<text x="28" y="418.0" text-anchor="start" class="">  SYS</text>
+<text x="94" y="418.0" text-anchor="start" class="">C · Rust · Linux</text>
+<text x="28" y="438.0" text-anchor="start" class="">  INFRA</text>
+<text x="94" y="438.0" text-anchor="start" class="">Docker · Nginx · GitHub Actions</text>
+<text x="28" y="458.0" text-anchor="start" class="">  WEB</text>
+<text x="94" y="458.0" text-anchor="start" class="">React · Next.js · Node · Postgres</text>
+<text x="28" y="478.0" text-anchor="start" class="">  APPS</text>
+<text x="94" y="478.0" text-anchor="start" class="">Kotlin · Android · Godot</text>
+<text x="28" y="498.0" text-anchor="start" class="">  SETUP</text>
+<text x="94" y="498.0" text-anchor="start" class="">Arch · Hyprland · Neovim · Zed</text>
+<line x1="28" y1="512.0" x2="352" y2="512.0" stroke-dasharray="4 4" class="rl"/>
+<text x="190.0" y="540.0" text-anchor="middle" class="d">THANK YOU · PLEASE COME AGAIN</text>
+</g></g></g>
+</svg>

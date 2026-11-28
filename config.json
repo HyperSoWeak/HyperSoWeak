@@ -1,0 +1,18 @@
+{
+  "user": "HyperSoWeak",
+  "name": "HYPER HU",
+  "handles": {
+    "codeforces": "hypersoweak",
+    "atcoder": "hypersoweak",
+    "leetcode": "hypersoweak"
+  },
+  "exclude_languages": ["HTML", "CSS", "SCSS", "TeX", "Jupyter Notebook", "Makefile", "CMake", "Dockerfile", "Batchfile", "Procfile"],
+  "stack": [
+    ["SYS", "C · Rust · Linux"],
+    ["INFRA", "Docker · Nginx · GitHub Actions"],
+    ["WEB", "React · Next.js · Node · Postgres"],
+    ["APPS", "Kotlin · Android · Godot"],
+    ["SETUP", "Arch · Hyprland · Neovim · Zed"]
+  ],
+  "badges": ["projects", "linkedin", "codeforces", "atcoder", "leetcode", "ctftime"]
+}

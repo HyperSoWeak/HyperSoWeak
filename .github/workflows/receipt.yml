@@ -1,0 +1,31 @@
+name: Reprint receipt
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [scripts/**, tests/**, config.json, .github/workflows/receipt.yml]
+
+permissions:
+  contents: write
+
+concurrency: receipt
+
+jobs:
+  reprint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Standard library only, so the runner's own python3 is enough (no setup-python version drift).
+      - run: python3 -m unittest discover -s tests
+      - run: python3 scripts/receipt.py
+        env:
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data
+          git diff --cached --quiet || { git commit -m "chore: reprint receipt" && git push; }

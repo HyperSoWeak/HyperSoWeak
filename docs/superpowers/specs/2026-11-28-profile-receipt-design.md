@@ -125,7 +125,7 @@ Repo set R = viewer repos with affiliations OWNER, COLLABORATOR or ORGANIZATION_
 
 ## Generator
 
-Single Python 3.12 script, standard library only (`urllib`, `json`), no runtime dependencies.
+Single Python 3 script, standard library only (`urllib`, `json`), no runtime dependencies.
 
 ```
 scripts/receipt.py      fetch + render; `--render-only` re-renders from cache
@@ -141,7 +141,7 @@ assets/*.svg            outputs: receipt-{activity,skills}-{light,dark}.svg, bad
 ## GitHub Action
 
 - `.github/workflows/receipt.yml`, triggers: `schedule` daily at `0 0 * * *` (08:00 Taipei), `workflow_dispatch`, and `push` to `main` touching `scripts/` or `config.json`.
-- `runs-on: ubuntu-latest`, `actions/checkout@v4`, `actions/setup-python@v5` with Python 3.12. Avoids the Python 3.8 breakage that killed github-stats.
+- `runs-on: ubuntu-latest`, `actions/checkout@v4`, then the runner's own `python3` (stdlib only, so no `setup-python`; avoids the version drift that broke github-stats). Unit tests run before the reprint.
 - Auth: secret `PROFILE_TOKEN`, a fine-grained or classic PAT with `repo` + `read:org`. The default `GITHUB_TOKEN` cannot see private repos outside this repo.
 - Commits `assets/` and `data/cache.json` back to `main` as `github-actions[bot]` with message `chore: reprint receipt`, only when something changed.
 
