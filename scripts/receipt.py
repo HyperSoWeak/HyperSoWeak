@@ -435,41 +435,6 @@ def badge_svg(t, label):
 '''
 
 
-# 5x7 dot-matrix glyphs, the way an impact receipt printer would set the name.
-GLYPHS = {
-    "H": ["10001", "10001", "10001", "11111", "10001", "10001", "10001"],
-    "Y": ["10001", "10001", "01010", "00100", "00100", "00100", "00100"],
-    "P": ["11110", "10001", "10001", "11110", "10000", "10000", "10000"],
-    "E": ["11111", "10000", "10000", "11110", "10000", "10000", "11111"],
-    "R": ["11110", "10001", "10001", "11110", "10100", "10010", "10001"],
-    "U": ["10001", "10001", "10001", "10001", "10001", "10001", "01110"],
-    " ": ["000"] * 7,
-}
-TITLE_INK = {"light": "#26241f", "dark": "#e4e0d3"}
-
-
-def title_svg(theme, text, pitch=9, r=3.3):
-    """Dot-matrix wordmark; the print head sweeps left to right one dot column at a time."""
-    col, dots = 0, []
-    for ch in text:
-        g = GLYPHS[ch]
-        for c in range(len(g[0])):
-            lit = "".join(f'<circle cx="{(col + c) * pitch + pitch / 2}" cy="{y * pitch + pitch / 2}" r="{r}"/>'
-                          for y in range(7) if g[y][c] == "1")
-            dots.append(f'<g style="animation-delay:{(col + c) * 35}ms">{lit}</g>')
-        col += len(g[0]) + 1
-    w, h = (col - 1) * pitch, 7 * pitch
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">
-<style>
-g{{fill:{TITLE_INK[theme]};opacity:0;animation:dot .12s steps(1) forwards}}
-@keyframes dot{{to{{opacity:1}}}}
-@media (prefers-reduced-motion:reduce){{g{{animation:none;opacity:1}}}}
-</style>
-{"".join(dots)}
-</svg>
-'''
-
-
 def render(stats, out=ASSETS):
     out.mkdir(exist_ok=True)
     parts = {"activity": activity(stats), "skills": skills(stats)}
@@ -481,7 +446,6 @@ def render(stats, out=ASSETS):
             (out / f"receipt-{key}-{theme}.svg").write_text(paper_svg(t, r, height, i * 2.8))
         for label in CONFIG["badges"]:
             (out / f"badge-{label}-{theme}.svg").write_text(badge_svg(t, label))
-        (out / f"title-{theme}.svg").write_text(title_svg(theme, CONFIG["name"]))
 
 
 def main():

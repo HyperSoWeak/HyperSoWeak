@@ -14,7 +14,7 @@ Non-goals: blog "latest post" (comes later, once hyper.tw serves `/blog/feed.xml
 Everything is centered (`<div align="center">`).
 
 ```
-[dot-matrix wordmark: assets/title-{light,dark}.svg]
+[signature: assets/signature-{light,dark}.svg]
 Software engineer from Taiwan · CS @ NTU
 Ex-Google SWE Intern · building Sophion AI & OwoJudge     (org links)
 
@@ -24,6 +24,7 @@ Ex-Google SWE Intern · building Sophion AI & OwoJudge     (org links)
 ```
 
 - No emoji, no class year.
+- Title: "Hyper Hu" as a handwritten signature (Ms Madi, OFL) converted to outline paths, on a dashed signature line at the baseline; a mask sweeps left to right over 1.4s so it looks written. Static asset built by hand with `scripts/signature.py` (needs fontTools), not by the action.
 - Badges: static SVGs, paper background, dashed border, uppercase mono label, no numbers. Each is wrapped in `<a>` and a `<picture>` with light/dark sources. Targets:
   - projects: https://hypersoweak.github.io/projects
   - linkedin: https://www.linkedin.com/in/hypersoweak

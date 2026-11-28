@@ -59,7 +59,7 @@ class Render(unittest.TestCase):
             for f in Path(d).glob("receipt-*.svg"):
                 root = ET.parse(f).getroot()
                 heights.add(root.get("height"))
-            self.assertEqual(len(list(Path(d).glob("*.svg"))), 4 + 2 + 2 * len(receipt.CONFIG["badges"]))
+            self.assertEqual(len(list(Path(d).glob("*.svg"))), 4 + 2 * len(receipt.CONFIG["badges"]))
             self.assertEqual(len(heights), 1)
             text = (Path(d) / "receipt-activity-light.svg").read_text()
             self.assertIn("REPRINT #1380", text)
