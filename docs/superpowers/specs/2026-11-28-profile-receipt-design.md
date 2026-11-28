@@ -157,4 +157,4 @@ assets/*.svg            outputs: receipt-{activity,skills}-{light,dark}.svg, bad
 ## Later
 
 - Latest blog post line once hyper.tw is live.
-- Archive or delete `HyperSoWeak/github-stats` (owner's call).
+- ~~Archive `HyperSoWeak/github-stats`~~ (archived 2026-11-29).
