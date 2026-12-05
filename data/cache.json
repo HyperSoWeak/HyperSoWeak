@@ -58,7 +58,7 @@
    "additions": 1643,
    "commits": 26,
    "deletions": 91,
-   "pushedAt": "2026-12-03T04:11:03Z"
+   "pushedAt": "2026-12-04T10:22:36Z"
   },
   "0e6acaebf11671b7": {
    "additions": 7065,
@@ -270,6 +270,12 @@
    "deletions": 284,
    "pushedAt": "2025-04-26T17:45:01Z"
   },
+  "3445d390e8702716": {
+   "additions": 1029,
+   "commits": 6,
+   "deletions": 123,
+   "pushedAt": "2026-12-04T12:47:06Z"
+  },
   "350e8a1070e2470e": {
    "additions": 11374,
    "commits": 82,
@@ -325,10 +331,10 @@
    "pushedAt": "2026-03-09T17:16:48Z"
   },
   "46210e1c84c51de5": {
-   "additions": 0,
-   "commits": 0,
-   "deletions": 0,
-   "pushedAt": "2026-12-03T03:17:26Z"
+   "additions": 1835,
+   "commits": 22,
+   "deletions": 456,
+   "pushedAt": "2026-12-04T10:53:46Z"
   },
   "49c610fa21ea567f": {
    "additions": 1586,
@@ -346,7 +352,7 @@
    "additions": 725,
    "commits": 7,
    "deletions": 121,
-   "pushedAt": "2026-11-14T18:18:07Z"
+   "pushedAt": "2026-12-05T04:43:44Z"
   },
   "4de38d5d65a26179": {
    "additions": 0,
@@ -1192,7 +1198,7 @@
    "additions": 3010,
    "commits": 29,
    "deletions": 432,
-   "pushedAt": "2026-12-02T21:33:58Z"
+   "pushedAt": "2026-12-04T00:57:08Z"
   },
   "fa77ff2f732e4862": {
    "additions": 0,
@@ -1238,49 +1244,49 @@
   }
  },
  "stats": {
-  "additions": 4398808,
-  "commits": 4523,
+  "additions": 4401672,
+  "commits": 4551,
   "created": "2023-02-17",
-  "deletions": 1084538,
+  "deletions": 1085117,
   "followers": 34,
-  "generated": "2026-12-04T00:56+00:00",
+  "generated": "2026-12-05T07:24+00:00",
   "languages": [
    [
     "TypeScript",
-    25.512492741911643
+    25.337749640939645
    ],
    [
     "C++",
-    23.474736140557557
+    23.359746578655557
    ],
    [
     "Python",
-    19.736456218037365
+    19.60127501106451
    ],
    [
     "Shell",
-    7.011199540587209
+    6.9631776259256535
    ],
    [
     "JavaScript",
-    5.998238843222496
+    5.957155015529191
    ],
    [
     "GDScript",
-    4.295584241932038
+    4.266162432055792
    ]
   ],
   "longest": 33,
-  "prs": 137,
+  "prs": 141,
   "ratings": {
    "atcoder": 1316,
    "codeforces": 1998,
    "leetcode": 1795
   },
-  "stars": 101,
-  "streak": 2,
-  "this_year": 2710,
-  "total": 5278,
+  "stars": 102,
+  "streak": 3,
+  "this_year": 2744,
+  "total": 5312,
   "weeks": [
    66,
    47,
@@ -1333,7 +1339,7 @@
    26,
    74,
    27,
-   29
+   63
   ]
  }
 }
