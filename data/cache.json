@@ -58,7 +58,7 @@
    "additions": 1643,
    "commits": 26,
    "deletions": 91,
-   "pushedAt": "2026-12-04T10:22:36Z"
+   "pushedAt": "2026-12-05T14:03:07Z"
   },
   "0e6acaebf11671b7": {
    "additions": 7065,
@@ -82,7 +82,7 @@
    "additions": 0,
    "commits": 0,
    "deletions": 0,
-   "pushedAt": "2026-12-01T06:15:07Z"
+   "pushedAt": "2026-12-05T15:10:54Z"
   },
   "1510adcc2c7d2c50": {
    "additions": 0,
@@ -352,7 +352,7 @@
    "additions": 725,
    "commits": 7,
    "deletions": 121,
-   "pushedAt": "2026-12-05T04:43:44Z"
+   "pushedAt": "2026-12-05T15:22:38Z"
   },
   "4de38d5d65a26179": {
    "additions": 0,
@@ -1198,7 +1198,7 @@
    "additions": 3010,
    "commits": 29,
    "deletions": 432,
-   "pushedAt": "2026-12-04T00:57:08Z"
+   "pushedAt": "2026-12-05T07:25:02Z"
   },
   "fa77ff2f732e4862": {
    "additions": 0,
@@ -1249,7 +1249,7 @@
   "created": "2023-02-17",
   "deletions": 1085117,
   "followers": 34,
-  "generated": "2026-12-05T07:24+00:00",
+  "generated": "2026-12-06T07:11+00:00",
   "languages": [
    [
     "TypeScript",
@@ -1277,18 +1277,17 @@
    ]
   ],
   "longest": 33,
-  "prs": 141,
+  "prs": 143,
   "ratings": {
    "atcoder": 1316,
    "codeforces": 1998,
    "leetcode": 1795
   },
   "stars": 102,
-  "streak": 3,
-  "this_year": 2744,
-  "total": 5312,
+  "streak": 4,
+  "this_year": 2746,
+  "total": 5314,
   "weeks": [
-   66,
    47,
    17,
    92,
@@ -1339,7 +1338,8 @@
    26,
    74,
    27,
-   63
+   65,
+   0
   ]
  }
 }
