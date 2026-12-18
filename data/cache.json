@@ -7,16 +7,16 @@
    "pushedAt": "2026-05-25T13:46:34Z"
   },
   "0353078f43a40675": {
-   "additions": 1552,
-   "commits": 118,
-   "deletions": 250,
-   "pushedAt": "2026-12-17T01:01:22Z"
+   "additions": 1777,
+   "commits": 131,
+   "deletions": 289,
+   "pushedAt": "2026-12-18T01:01:22Z"
   },
   "04148d04587cfb75": {
-   "additions": 3035,
-   "commits": 53,
+   "additions": 3040,
+   "commits": 54,
    "deletions": 582,
-   "pushedAt": "2026-12-03T08:20:12Z"
+   "pushedAt": "2026-12-17T20:41:40Z"
   },
   "04ebd2eca5a545cf": {
    "additions": 1,
@@ -67,10 +67,10 @@
    "pushedAt": "2025-12-13T20:41:35Z"
   },
   "0e5793653ffa7da7": {
-   "additions": 5206,
-   "commits": 45,
-   "deletions": 709,
-   "pushedAt": "2026-12-16T17:04:05Z"
+   "additions": 5216,
+   "commits": 47,
+   "deletions": 715,
+   "pushedAt": "2026-12-17T20:23:57Z"
   },
   "0e6acaebf11671b7": {
    "additions": 7065,
@@ -340,7 +340,7 @@
    "additions": 955,
    "commits": 3,
    "deletions": 4,
-   "pushedAt": "2026-12-16T13:51:27Z"
+   "pushedAt": "2026-12-17T23:43:58Z"
   },
   "449fae5aebcdfdbd": {
    "additions": 58,
@@ -1171,10 +1171,10 @@
    "pushedAt": "2025-12-20T00:21:05Z"
   },
   "ea1989dcc8ec8719": {
-   "additions": 7737,
-   "commits": 51,
-   "deletions": 4082,
-   "pushedAt": "2026-12-16T14:04:51Z"
+   "additions": 7808,
+   "commits": 53,
+   "deletions": 4164,
+   "pushedAt": "2026-12-17T18:55:29Z"
   },
   "eae331508942f414": {
    "additions": 0,
@@ -1240,7 +1240,7 @@
    "additions": 3010,
    "commits": 29,
    "deletions": 432,
-   "pushedAt": "2026-12-16T11:39:56Z"
+   "pushedAt": "2026-12-17T05:37:25Z"
   },
   "fa77ff2f732e4862": {
    "additions": 0,
@@ -1286,12 +1286,12 @@
   }
  },
  "stats": {
-  "additions": 4451214,
-  "commits": 4743,
+  "additions": 4451525,
+  "commits": 4761,
   "created": "2023-02-17",
-  "deletions": 1107113,
+  "deletions": 1107240,
   "followers": 34,
-  "generated": "2026-12-17T05:36+00:00",
+  "generated": "2026-12-18T04:59+00:00",
   "languages": [
    [
     "TypeScript",
@@ -1303,11 +1303,11 @@
    ],
    [
     "Python",
-    20.17329451318309
+    20.17252121528311
    ],
    [
     "Shell",
-    7.016106053487334
+    7.016879351387315
    ],
    [
     "JavaScript",
@@ -1319,16 +1319,16 @@
    ]
   ],
   "longest": 33,
-  "prs": 156,
+  "prs": 157,
   "ratings": {
    "atcoder": 1316,
    "codeforces": 1998,
    "leetcode": 1795
   },
   "stars": 102,
-  "streak": 10,
-  "this_year": 2985,
-  "total": 5553,
+  "streak": 11,
+  "this_year": 3027,
+  "total": 5595,
   "weeks": [
    17,
    92,
@@ -1380,8 +1380,8 @@
    74,
    27,
    88,
-   65,
-   151
+   84,
+   174
   ]
  }
 }
