@@ -7,10 +7,10 @@
    "pushedAt": "2026-05-25T13:46:34Z"
   },
   "0353078f43a40675": {
-   "additions": 4414,
-   "commits": 201,
-   "deletions": 564,
-   "pushedAt": "2026-12-20T04:12:22Z"
+   "additions": 4458,
+   "commits": 209,
+   "deletions": 566,
+   "pushedAt": "2026-12-21T05:10:11Z"
   },
   "04148d04587cfb75": {
    "additions": 3042,
@@ -70,7 +70,7 @@
    "additions": 5267,
    "commits": 51,
    "deletions": 724,
-   "pushedAt": "2026-12-18T16:52:53Z"
+   "pushedAt": "2026-12-21T00:27:22Z"
   },
   "0e6acaebf11671b7": {
    "additions": 7065,
@@ -295,10 +295,10 @@
    "pushedAt": "2026-12-19T06:54:42Z"
   },
   "3445d390e8702716": {
-   "additions": 1085,
-   "commits": 7,
-   "deletions": 779,
-   "pushedAt": "2026-12-19T16:17:47Z"
+   "additions": 1281,
+   "commits": 8,
+   "deletions": 829,
+   "pushedAt": "2026-12-21T05:10:07Z"
   },
   "350e8a1070e2470e": {
    "additions": 11374,
@@ -346,7 +346,7 @@
    "additions": 955,
    "commits": 3,
    "deletions": 4,
-   "pushedAt": "2026-12-19T15:07:26Z"
+   "pushedAt": "2026-12-20T20:56:45Z"
   },
   "449fae5aebcdfdbd": {
    "additions": 58,
@@ -1252,7 +1252,7 @@
    "additions": 3010,
    "commits": 29,
    "deletions": 432,
-   "pushedAt": "2026-12-19T04:54:12Z"
+   "pushedAt": "2026-12-20T04:43:41Z"
   },
   "fa77ff2f732e4862": {
    "additions": 0,
@@ -1298,12 +1298,12 @@
   }
  },
  "stats": {
-  "additions": 4485908,
-  "commits": 4880,
+  "additions": 4486148,
+  "commits": 4889,
   "created": "2023-02-17",
-  "deletions": 1111302,
+  "deletions": 1111354,
   "followers": 34,
-  "generated": "2026-12-20T04:43+00:00",
+  "generated": "2026-12-21T05:13+00:00",
   "languages": [
    [
     "TypeScript",
@@ -1311,7 +1311,7 @@
    ],
    [
     "C++",
-    22.461348939832632
+    23.037943047402898
    ],
    [
     "Python",
@@ -1331,16 +1331,16 @@
    ]
   ],
   "longest": 33,
-  "prs": 159,
+  "prs": 161,
   "ratings": {
    "atcoder": 1316,
    "codeforces": 1998,
    "leetcode": 1795
   },
   "stars": 102,
-  "streak": 13,
-  "this_year": 3149,
-  "total": 5717,
+  "streak": 14,
+  "this_year": 3160,
+  "total": 5728,
   "weeks": [
    92,
    115,
@@ -1393,7 +1393,7 @@
    88,
    85,
    291,
-   4
+   15
   ]
  }
 }
