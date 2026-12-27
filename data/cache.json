@@ -7,10 +7,10 @@
    "pushedAt": "2026-05-25T13:46:34Z"
   },
   "0353078f43a40675": {
-   "additions": 5311,
-   "commits": 312,
-   "deletions": 2658,
-   "pushedAt": "2026-12-26T04:07:48Z"
+   "additions": 5382,
+   "commits": 328,
+   "deletions": 2663,
+   "pushedAt": "2026-12-27T04:13:14Z"
   },
   "04148d04587cfb75": {
    "additions": 3042,
@@ -76,7 +76,7 @@
    "additions": 5267,
    "commits": 51,
    "deletions": 724,
-   "pushedAt": "2026-12-22T19:26:54Z"
+   "pushedAt": "2026-12-26T19:10:21Z"
   },
   "0e6acaebf11671b7": {
    "additions": 7065,
@@ -346,7 +346,7 @@
    "additions": 965,
    "commits": 4,
    "deletions": 14,
-   "pushedAt": "2026-12-25T21:46:41Z"
+   "pushedAt": "2026-12-26T19:31:58Z"
   },
   "449fae5aebcdfdbd": {
    "additions": 58,
@@ -1195,10 +1195,10 @@
    "pushedAt": "2025-12-20T00:21:05Z"
   },
   "ea1989dcc8ec8719": {
-   "additions": 8653,
-   "commits": 71,
+   "additions": 8655,
+   "commits": 72,
    "deletions": 4321,
-   "pushedAt": "2026-12-23T18:10:09Z"
+   "pushedAt": "2026-12-26T19:16:39Z"
   },
   "eae331508942f414": {
    "additions": 0,
@@ -1264,7 +1264,7 @@
    "additions": 3010,
    "commits": 29,
    "deletions": 432,
-   "pushedAt": "2026-12-25T05:41:43Z"
+   "pushedAt": "2026-12-26T05:37:12Z"
   },
   "fa77ff2f732e4862": {
    "additions": 0,
@@ -1310,12 +1310,12 @@
   }
  },
  "stats": {
-  "additions": 4521091,
-  "commits": 5063,
+  "additions": 4521164,
+  "commits": 5080,
   "created": "2023-02-17",
-  "deletions": 1125269,
+  "deletions": 1125274,
   "followers": 34,
-  "generated": "2026-12-26T05:36+00:00",
+  "generated": "2026-12-27T05:27+00:00",
   "languages": [
    [
     "TypeScript",
@@ -1343,18 +1343,17 @@
    ]
   ],
   "longest": 33,
-  "prs": 166,
+  "prs": 167,
   "ratings": {
    "atcoder": 1316,
    "codeforces": 1998,
    "leetcode": 1795
   },
   "stars": 102,
-  "streak": 19,
-  "this_year": 3345,
-  "total": 5913,
+  "streak": 20,
+  "this_year": 3363,
+  "total": 5931,
   "weeks": [
-   92,
    115,
    2,
    65,
@@ -1405,7 +1404,8 @@
    88,
    85,
    291,
-   200
+   209,
+   9
   ]
  }
 }
