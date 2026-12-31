@@ -7,10 +7,10 @@
    "pushedAt": "2026-05-25T13:46:34Z"
   },
   "0353078f43a40675": {
-   "additions": 5702,
-   "commits": 377,
-   "deletions": 2680,
-   "pushedAt": "2026-12-30T05:44:10Z"
+   "additions": 5764,
+   "commits": 396,
+   "deletions": 2684,
+   "pushedAt": "2026-12-31T01:00:44Z"
   },
   "04148d04587cfb75": {
    "additions": 3042,
@@ -73,10 +73,10 @@
    "pushedAt": "2025-12-13T20:41:35Z"
   },
   "0e5793653ffa7da7": {
-   "additions": 5329,
-   "commits": 53,
-   "deletions": 726,
-   "pushedAt": "2026-12-30T05:30:54Z"
+   "additions": 5975,
+   "commits": 78,
+   "deletions": 964,
+   "pushedAt": "2026-12-30T16:44:10Z"
   },
   "0e6acaebf11671b7": {
    "additions": 7065,
@@ -346,7 +346,7 @@
    "additions": 965,
    "commits": 4,
    "deletions": 14,
-   "pushedAt": "2026-12-29T23:49:25Z"
+   "pushedAt": "2026-12-31T00:45:46Z"
   },
   "449fae5aebcdfdbd": {
    "additions": 58,
@@ -382,7 +382,7 @@
    "additions": 725,
    "commits": 7,
    "deletions": 121,
-   "pushedAt": "2026-12-18T15:50:25Z"
+   "pushedAt": "2026-12-30T14:20:23Z"
   },
   "4de38d5d65a26179": {
    "additions": 0,
@@ -1195,10 +1195,10 @@
    "pushedAt": "2025-12-20T00:21:05Z"
   },
   "ea1989dcc8ec8719": {
-   "additions": 8663,
-   "commits": 73,
+   "additions": 8668,
+   "commits": 74,
    "deletions": 4321,
-   "pushedAt": "2026-12-29T09:14:03Z"
+   "pushedAt": "2026-12-30T09:05:06Z"
   },
   "eae331508942f414": {
    "additions": 0,
@@ -1264,7 +1264,7 @@
    "additions": 3010,
    "commits": 29,
    "deletions": 432,
-   "pushedAt": "2026-12-29T06:54:51Z"
+   "pushedAt": "2026-12-30T05:58:13Z"
   },
   "fa77ff2f732e4862": {
    "additions": 0,
@@ -1310,12 +1310,12 @@
   }
  },
  "stats": {
-  "additions": 4521554,
-  "commits": 5132,
+  "additions": 4522267,
+  "commits": 5177,
   "created": "2023-02-17",
-  "deletions": 1125293,
+  "deletions": 1125535,
   "followers": 34,
-  "generated": "2026-12-30T05:57+00:00",
+  "generated": "2026-12-31T05:58+00:00",
   "languages": [
    [
     "TypeScript",
@@ -1343,16 +1343,16 @@
    ]
   ],
   "longest": 33,
-  "prs": 169,
+  "prs": 174,
   "ratings": {
    "atcoder": 1316,
    "codeforces": 1998,
    "leetcode": 1795
   },
   "stars": 102,
-  "streak": 23,
-  "this_year": 3417,
-  "total": 5985,
+  "streak": 24,
+  "this_year": 3467,
+  "total": 6035,
   "weeks": [
    115,
    2,
@@ -1404,8 +1404,8 @@
    88,
    85,
    291,
-   209,
-   63
+   215,
+   107
   ]
  }
 }
