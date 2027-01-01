@@ -7,10 +7,10 @@
    "pushedAt": "2026-05-25T13:46:34Z"
   },
   "0353078f43a40675": {
-   "additions": 5764,
-   "commits": 396,
-   "deletions": 2684,
-   "pushedAt": "2026-12-31T01:00:44Z"
+   "additions": 5870,
+   "commits": 410,
+   "deletions": 2687,
+   "pushedAt": "2027-01-01T04:04:03Z"
   },
   "04148d04587cfb75": {
    "additions": 3042,
@@ -73,10 +73,10 @@
    "pushedAt": "2025-12-13T20:41:35Z"
   },
   "0e5793653ffa7da7": {
-   "additions": 5975,
-   "commits": 78,
-   "deletions": 964,
-   "pushedAt": "2026-12-30T16:44:10Z"
+   "additions": 6243,
+   "commits": 82,
+   "deletions": 992,
+   "pushedAt": "2026-12-31T15:13:37Z"
   },
   "0e6acaebf11671b7": {
    "additions": 7065,
@@ -346,7 +346,7 @@
    "additions": 965,
    "commits": 4,
    "deletions": 14,
-   "pushedAt": "2026-12-31T00:45:46Z"
+   "pushedAt": "2027-01-01T02:20:25Z"
   },
   "449fae5aebcdfdbd": {
    "additions": 58,
@@ -1264,7 +1264,7 @@
    "additions": 3010,
    "commits": 29,
    "deletions": 432,
-   "pushedAt": "2026-12-30T05:58:13Z"
+   "pushedAt": "2026-12-31T05:59:26Z"
   },
   "fa77ff2f732e4862": {
    "additions": 0,
@@ -1310,12 +1310,12 @@
   }
  },
  "stats": {
-  "additions": 4522267,
-  "commits": 5177,
+  "additions": 4522641,
+  "commits": 5195,
   "created": "2023-02-17",
-  "deletions": 1125535,
+  "deletions": 1125566,
   "followers": 34,
-  "generated": "2026-12-31T05:58+00:00",
+  "generated": "2027-01-01T06:29+00:00",
   "languages": [
    [
     "TypeScript",
@@ -1343,16 +1343,16 @@
    ]
   ],
   "longest": 33,
-  "prs": 174,
+  "prs": 175,
   "ratings": {
    "atcoder": 1316,
    "codeforces": 1998,
    "leetcode": 1795
   },
   "stars": 102,
-  "streak": 24,
-  "this_year": 3467,
-  "total": 6035,
+  "streak": 25,
+  "this_year": 8,
+  "total": 6054,
   "weeks": [
    115,
    2,
@@ -1405,7 +1405,7 @@
    85,
    291,
    215,
-   107
+   126
   ]
  }
 }
